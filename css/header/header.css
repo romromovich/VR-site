@@ -1,0 +1,17 @@
+.header{
+    padding-top: 135px;
+}
+
+.header h1{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.header p{
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+.header img{
+    width: 100%;
+}

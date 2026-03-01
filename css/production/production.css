@@ -1,0 +1,114 @@
+.production{
+
+}
+
+.production-cards {
+    display: grid;
+    grid-template-rows: repeat(2,350px);
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-areas: 
+    "gs ac ma"
+    "gs gp gp"
+    ;
+    gap: 20px;
+    
+}
+
+
+
+.Glasses-light {
+    grid-area: gs;
+    background: url(product-1.png) center/cover no-repeat;
+    padding: 10px;
+    position: relative;
+}
+
+.Glasses-light p{
+    font-size: 1.7rem;
+    margin-top: 35px;
+}
+
+
+
+.accessories {
+    grid-area: ac;
+    background: url(product-3.png) center/cover no-repeat;
+    color: var(--font-color2);
+    padding: 10px;
+    position: relative;
+
+}
+
+.Market {
+    grid-area: ma;
+    background: url(product-4.png) center/cover no-repeat;
+    color: var(--font-color2);
+    padding: 10px;
+    position: relative;
+}
+
+.Market p{
+    font-size: 1.7rem;
+    margin-top: 35px;
+}
+
+.Glasses-PRO{
+    grid-area: gp;
+    background: url(product-2.png) center/cover no-repeat;
+    color: var(--font-color2);
+    padding: 10px;
+    position: relative;
+}
+
+.Glasses-PRO p{
+    font-size: 1.7rem;
+    margin-top: 35px;
+}
+
+.prod-hr{
+    margin: 25px 0;
+}
+
+.Glasses-a{
+    background-color: var(--accent-color);
+    color: var(--font-color2);
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 10px;
+    position: absolute;
+    bottom: 30px;
+    right: 30px;
+}
+
+.acc-a{
+    background-color: var(--accent-color);
+    color: var(--font-color2);
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 10px;
+    position: absolute;
+    bottom: 30px;
+    right: 30px;
+}
+
+.mar-a{
+    background-color: var(--accent-color);
+    color: var(--font-color2);
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 10px;
+    position: absolute;
+    bottom: 30px;
+    right: 30px;
+}
+
+.pro-a{
+    background-color: var(--accent-color);
+    color: var(--font-color2);
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 10px;
+    position: absolute;
+    bottom: 30px;
+    right: 30px;
+}

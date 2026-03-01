@@ -1,0 +1,81 @@
+.VR-lite-img{
+    width: 50%;
+}
+
+
+.VR-lite div{
+    display: flex;
+    flex-direction: column;
+    width: 45%;
+    justify-content: center;
+    align-items: end;
+    text-align: right;
+}
+
+.VR-lite hr{
+    height: 3px;
+    width: 350px;
+    background-color: black;
+    margin: 20px 0;
+}
+
+.VR-lite p{
+    font-size: 1.5rem;
+}
+
+.VR-lite{
+    display: flex;
+    justify-content: space-between;
+}
+
+.VR-lite-about{
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+}
+
+.Lite-about-left{
+    background-color: var(--font-color1);
+    color: var(--font-color2);
+    width: 49%;
+    height: 1000px;
+    padding: 25px;
+}
+
+.Lite-about-left div{
+    padding: 20px 0;
+}
+
+.Lite-about-left h2{
+    font-size: 4rem;
+}
+
+.Lite-about-left p{
+    font-size: 1.5rem;
+}
+
+.Lite-about-right{
+    background: var(--grad1);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: var(--font-color2);
+    height: 500px;
+    width: 49%;
+    text-align: right;
+    padding: 20px;
+    align-items: end;
+}
+
+.Lite-about-right a{
+    width: 200px;
+    border-radius: 5px;
+    margin-left: 15px;
+    border: none;
+    padding: 15px;
+    background-color: var(--accent-color);
+    color: var(--font-color2);
+    text-decoration: none;
+    text-align: center;
+    
+}

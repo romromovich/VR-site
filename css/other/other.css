@@ -1,0 +1,41 @@
+.other{
+}
+
+.other-left{
+    width: 50%;
+    height: 800px;
+}
+
+.other-left img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}   
+
+.other-right{
+    display: flex;
+    width: 50%;
+    flex-wrap: wrap;
+    height: 800px;
+    justify-content: space-between;
+    align-content: space-around;
+    transform: translateX(-70px);
+}
+
+.other-card{
+    background-color: var(--card-color);
+    width: 40%;
+    height: 300px;
+    color: var(--font-color2);
+    padding: 10px;
+
+}
+
+.other-card h3{
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.other-container{
+    display: flex;
+}

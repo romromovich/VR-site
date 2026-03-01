@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Заказать</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="img/favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="order-head">
+            <a href="index.html" class="order-link"><img src="img/menu-open-arrow.svg" alt=""><span>Назад</span></a>
+            <h1 class="order">Оформить <br>заказ</h1>
+        </div>
+        <hr class="order-hr">
+        <form class="first-form" action="https://api.web3forms.com/submit" method="POST">
+             <input type="hidden" name="access_key" value="28a2286d-cf60-49ab-86c9-d79a18b2a040">
+            <h2>Email</h2>
+            <input type="text" placeholder="abc123@gmail.com" class="first-form-input" name="email" required>
+            <h2>Адрес</h2>
+            <input type="text" placeholder="Москва, ул.Московская 23" class="first-form-input" name="adress" required>
+            <h2>Добавить к заказу</h2>
+            <div class="form-things">
+                <div>
+                    <input type="checkbox" id="case" class="checkbox-form" name="Кейс">
+                    <label for="case" class="case">Кейс</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="frame" class="checkbox-form" name="Оправа">
+                    <label for="frame" class="frame">Оправу</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="cable" class="checkbox-form" name="Кабель зарядки">
+                    <label for="cable" class="cable">Кабель зарядки</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="wireless" class="checkbox-form" name="Беспроводная зарядка">
+                    <label for="wireless" class="wireless">Беспроводная зарядка</label>
+                </div>
+            </div>
+            <h2>Страна доставки</h2>
+            <input type="text" placeholder="Россия" class="first-form-input" name="Страна" required>
+            <div class="div-form-btn">
+                <button class="form-btn" type="submit">Оформить</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

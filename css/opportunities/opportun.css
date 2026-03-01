@@ -1,0 +1,135 @@
+.opportunities {
+
+}
+.opp {
+    display: flex;
+}
+.opp-left {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 25%;
+    height: 600px;
+}
+
+.opp-left label{
+    background-color: var(--bg-color);
+    width: 100%;
+    height: 25%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--font-color1);
+    
+}
+.opp-right {
+    width: 75%;
+    height: 600px;
+}
+
+.opp-hr{
+    margin: 20px 0;
+}
+
+.opp input{
+    position: fixed;
+    visibility: hidden;
+    opacity: 0;
+    z-index: -1;
+}
+
+.opp-card1{
+    background: url(opp-img1.png) center/cover no-repeat;
+    height: 0;
+    overflow: hidden;
+    display: flex;
+    justify-content: end;
+    align-items: end;
+    font-size: 1.5rem;
+    color: white;
+    transition: 0.3s;
+}
+
+.opp-card p{
+    width: 30%;
+    padding: 20px;
+    text-align: right;
+}
+
+.opp-card2{
+    background: url(opp-img2.png) center/cover no-repeat;
+    height: 0;
+    overflow: hidden;
+    display: flex;
+    justify-content: end;
+    align-items: end;
+    font-size: 1.5rem;
+    color: white;
+    transition: 0.3s;
+}
+
+.opp-card3{
+    background: url(opp-img3.png) center/cover no-repeat;
+    height: 0;
+    overflow: hidden;
+    display: flex;
+    justify-content: end;
+    align-items: end;
+    font-size: 1.5rem;
+    color: white;
+    transition: 0.3s;
+
+}
+
+.opp-card4{
+    background: url(opp-img4.png) center/cover no-repeat;
+    height: 0;
+    overflow: hidden;
+    display: flex;
+    justify-content: end;
+    align-items: end;
+    font-size: 1.5rem;
+    color: white;
+    transition: 0.3s;
+}
+
+.fitnes-radio:checked ~ .opp-right .opp-card1{
+    height: 100%;
+
+
+}
+
+.work-radio:checked ~ .opp-right .opp-card2{
+    height: 100%;
+    
+}
+
+.games-radio:checked ~ .opp-right .opp-card3{
+    height: 100%;
+    
+}
+
+.studies-radio:checked ~ .opp-right .opp-card4{
+    height: 100%;
+    
+}
+
+.fitnes-radio:checked ~ .opp-left .fitnes-label{
+    background-color: var(--card-color);
+    color: var(--font-color2);
+}
+
+.work-radio:checked ~ .opp-left .work-label{
+    background-color: var(--card-color);
+    color: var(--font-color2);
+}
+
+.games-radio:checked ~ .opp-left .games-label{
+    background-color: var(--card-color);
+    color: var(--font-color2);
+}
+
+.studies-radio:checked ~ .opp-left .studies-label{
+    background-color: var(--card-color);
+    color: var(--font-color2);
+}

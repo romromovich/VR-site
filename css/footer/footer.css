@@ -1,0 +1,80 @@
+.footer {
+    background-color: var(--font-color1);
+}
+.footer-top {
+    display: flex;
+    position: relative;
+}
+.VR-shop {
+    text-decoration: none;
+    color: var(--font-color2);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    margin-right: 30px;
+}
+
+.VR-shop a{
+    text-decoration: none;
+    color: var(--font-color2);
+    margin-top: 10px;
+}
+
+.footer-test{
+    position: absolute;
+    right: 0;
+    top: 0;
+    color: var(--font-color2);
+    font-size: 1.5rem;
+    
+}
+
+.Footer-middle {
+    color: var(--font-color2);
+    margin-top: 30px;
+    text-align: right;
+    margin-bottom: 30px;
+}
+.footer-bottom {
+    color: var(--font-color2);
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.footer-social{
+    display: flex;
+    justify-content: space-between;
+    width: 60%;
+    flex-wrap: wrap;
+}
+
+.footer-social hr{
+    width: 100%;
+    margin-top: 15px;
+}
+
+.bottom-imgs {
+    display: flex;
+    align-items: center;
+}
+
+.bottom-imgs img{
+    margin-left: 15px;
+}
+
+.bottom-btn {
+
+}
+
+.bottom-btn a{
+    width: 200px;
+    height: 70px;
+    background-color: var(--font-color2);
+    text-decoration: none;
+    color: var(--font-color1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
